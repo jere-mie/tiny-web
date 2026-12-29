@@ -1,4 +1,4 @@
-const CACHE_NAME = 'currency-converter-cache-v1';
+const CACHE_NAME = 'currency-converter-cache-v2';
 const urlsToCache = [
   '/currency/',
   '/currency/index.html',
